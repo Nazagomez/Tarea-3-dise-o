@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Declaración del Impuesto sobre Bienes Inmuebles</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="bg-body-tertiary">
+  <main class="container py-4 py-lg-5">
+    <section class="form-shell">
+      <header class="text-center mb-4">
+        <p class="text-uppercase fw-semibold text-primary-emphasis mb-1">Municipalidad de Desamparados</p>
+        <h1 class="h3 mb-2">Declaración del Impuesto sobre Bienes Inmuebles</h1>
+        <p class="text-secondary mb-0">Complete toda la información con datos verídicos del propietario y del inmueble.</p>
+      </header>
+
+      <form class="vstack gap-4">
+        <article class="card shadow-sm border-0">
+          <div class="card-body">
+            <h2 class="h5 mb-3"><span class="badge text-bg-primary me-2">Cuadro I</span>Identificación del propietario</h2>
+            <div class="row g-3">
+              <div class="col-md-4">
+                <label for="cedulaPropietario" class="form-label">1. N° de cédula (física o jurídica)</label>
+                <input id="cedulaPropietario" type="text" class="form-control">
+              </div>
+              <div class="col-md-8">
+                <label for="nombrePropietario" class="form-label">2. Apellidos y nombre o razón social</label>
+                <input id="nombrePropietario" type="text" class="form-control">
+              </div>
+              <div class="col-12">
+                <label for="domicilioPropietario" class="form-label">3. Domicilio fiscal (señas)</label>
+                <input id="domicilioPropietario" type="text" class="form-control">
+              </div>
+              <div class="col-md-4">
+                <label for="provinciaPropietario" class="form-label">4. Provincia</label>
+                <input id="provinciaPropietario" type="text" class="form-control">
+              </div>
+              <div class="col-md-2">
+                <label for="cantonPropietario" class="form-label">5. N° cantón</label>
+                <input id="cantonPropietario" type="text" class="form-control">
+              </div>
+              <div class="col-md-2">
+                <label for="distritoPropietario" class="form-label">6. Distrito</label>
+                <input id="distritoPropietario" type="text" class="form-control">
+              </div>
+              <div class="col-md-2">
+                <label for="telefonoPropietario" class="form-label">7. N° teléfono</label>
+                <input id="telefonoPropietario" type="tel" class="form-control">
+              </div>
+              <div class="col-md-2">
+                <label for="faxPropietario" class="form-label">8. N° fax</label>
+                <input id="faxPropietario" type="text" class="form-control">
+              </div>
+              <div class="col-12">
+                <label for="correoPropietario" class="form-label">9. Correo electrónico para notificaciones</label>
+                <input id="correoPropietario" type="email" class="form-control">
+              </div>
+            </div>
+
+            <hr class="my-4">
+            <p class="text-uppercase small fw-semibold text-secondary mb-3">En caso de persona jurídica: datos del representante legal</p>
+
+            <div class="row g-3">
+              <div class="col-md-4">
+                <label for="cedulaRepresentante" class="form-label">10. N° cédula</label>
+                <input id="cedulaRepresentante" type="text" class="form-control">
+              </div>
+              <div class="col-md-8">
+                <label for="nombreRepresentante" class="form-label">11. Nombre y apellidos</label>
+                <input id="nombreRepresentante" type="text" class="form-control">
+              </div>
+              <div class="col-12">
+                <label for="domicilioRepresentante" class="form-label">12. Domicilio fiscal (señas)</label>
+                <input id="domicilioRepresentante" type="text" class="form-control">
+              </div>
+              <div class="col-md-4">
+                <label for="provinciaRepresentante" class="form-label">13. Provincia</label>
+                <input id="provinciaRepresentante" type="text" class="form-control">
+              </div>
+              <div class="col-md-2">
+                <label for="cantonRepresentante" class="form-label">14. Cantón</label>
+                <input id="cantonRepresentante" type="text" class="form-control">
+              </div>
+              <div class="col-md-2">
+                <label for="distritoRepresentante" class="form-label">15. Distrito</label>
+                <input id="distritoRepresentante" type="text" class="form-control">
+              </div>
+              <div class="col-md-2">
+                <label for="telefonoRepresentante" class="form-label">16. N° teléfono</label>
+                <input id="telefonoRepresentante" type="tel" class="form-control">
+              </div>
+              <div class="col-md-2">
+                <label for="faxRepresentante" class="form-label">17. N° fax</label>
+                <input id="faxRepresentante" type="text" class="form-control">
+              </div>
+              <div class="col-12">
+                <label for="correoRepresentante" class="form-label">18. Correo electrónico para notificaciones</label>
+                <input id="correoRepresentante" type="email" class="form-control">
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card shadow-sm border-0">
+          <div class="card-body">
+            <h2 class="h5 mb-3"><span class="badge text-bg-primary me-2">Cuadro II</span>Identificación de la propiedad</h2>
+            <div class="row g-3">
+              <div class="col-md-3">
+                <label for="ubicacionDistrito" class="form-label">19. Ubicación: distrito</label>
+                <input id="ubicacionDistrito" type="text" class="form-control">
+              </div>
+              <div class="col-md-9">
+                <label for="ubicacionDireccion" class="form-label">Dirección exacta</label>
+                <input id="ubicacionDireccion" type="text" class="form-control">
+              </div>
+              <div class="col-md-4">
+                <label for="numeroFinca" class="form-label">20. N° de finca</label>
+                <input id="numeroFinca" type="text" class="form-control">
+              </div>
+              <div class="col-md-4">
+                <label for="planoCatastro" class="form-label">21. N° plano catastro</label>
+                <input id="planoCatastro" type="text" class="form-control">
+              </div>
+              <div class="col-md-4">
+                <label for="areaTerreno" class="form-label">22. Área (m²)</label>
+                <input id="areaTerreno" type="number" class="form-control">
+              </div>
+            </div>
+
+            <div class="row g-4 mt-1">
+              <div class="col-lg-4">
+                <fieldset class="checkbox-group">
+                  <legend>23. Servicios públicos que posee</legend>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="servicioAcera"><label class="form-check-label" for="servicioAcera">Acera</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="servicioCordon"><label class="form-check-label" for="servicioCordon">Cordón y caño</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="servicioCaneria"><label class="form-check-label" for="servicioCaneria">Cañería</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="servicioAlcantarillado"><label class="form-check-label" for="servicioAlcantarillado">Alcantarillado</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="servicioTelefono"><label class="form-check-label" for="servicioTelefono">Teléfono</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="servicioElectricidad"><label class="form-check-label" for="servicioElectricidad">Electricidad</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="servicioAlumbrado"><label class="form-check-label" for="servicioAlumbrado">Alumbrado público</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="servicioTodos"><label class="form-check-label" for="servicioTodos">Todos los anteriores</label></div>
+                </fieldset>
+              </div>
+              <div class="col-lg-4">
+                <fieldset class="checkbox-group">
+                  <legend>24. Vía de acceso principal</legend>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="viaAsfaltado"><label class="form-check-label" for="viaAsfaltado">Camino asfaltado</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="viaLastre"><label class="form-check-label" for="viaLastre">Camino de lastre</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="viaTierra"><label class="form-check-label" for="viaTierra">Camino de tierra</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="viaAlameda"><label class="form-check-label" for="viaAlameda">Alameda</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="viaFerrea"><label class="form-check-label" for="viaFerrea">Línea férrea</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="viaServidumbre"><label class="form-check-label" for="viaServidumbre">Servidumbre</label></div>
+                </fieldset>
+              </div>
+              <div class="col-lg-4">
+                <fieldset class="checkbox-group">
+                  <legend>25 y 26. Frente y regularidad</legend>
+                  <label for="frentePropiedad" class="form-label">Frente de propiedad (metros)</label>
+                  <input id="frentePropiedad" type="number" class="form-control mb-3">
+                  <div class="form-check"><input class="form-check-input" type="radio" name="regularidad" id="regularidadRegular"><label class="form-check-label" for="regularidadRegular">Regular</label></div>
+                  <div class="form-check"><input class="form-check-input" type="radio" name="regularidad" id="regularidadIrregular"><label class="form-check-label" for="regularidadIrregular">Irregular</label></div>
+                </fieldset>
+              </div>
+            </div>
+
+            <div class="row g-4 mt-1">
+              <div class="col-lg-4">
+                <fieldset class="checkbox-group">
+                  <legend>27. Pendiente</legend>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="pendientePlano"><label class="form-check-label" for="pendientePlano">Plano (0 - 5%)</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="pendienteOndulado"><label class="form-check-label" for="pendienteOndulado">Ondulado (5 - 15%)</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="pendienteAccidentado"><label class="form-check-label" for="pendienteAccidentado">Accidentado (16 - 30%)</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="pendienteMuyAccidentado"><label class="form-check-label" for="pendienteMuyAccidentado">Muy accidentado (30 - 45%)</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="pendienteQuebrado"><label class="form-check-label" for="pendienteQuebrado">Quebrado (45 - 60%)</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="pendienteMuyQuebrado"><label class="form-check-label" for="pendienteMuyQuebrado">Muy quebrado (más de 60%)</label></div>
+                </fieldset>
+              </div>
+              <div class="col-lg-4">
+                <fieldset class="checkbox-group">
+                  <legend>28. Nivel</legend>
+                  <label for="nivelANivel" class="form-label">A nivel</label>
+                  <input id="nivelANivel" type="number" class="form-control mb-2">
+                  <label for="nivelSobre" class="form-label">Sobre nivel (metros)</label>
+                  <input id="nivelSobre" type="number" class="form-control mb-2">
+                  <label for="nivelBajo" class="form-label">Bajo nivel (metros)</label>
+                  <input id="nivelBajo" type="number" class="form-control">
+                </fieldset>
+              </div>
+              <div class="col-lg-4">
+                <fieldset class="checkbox-group">
+                  <legend>29. Ubicación en la manzana</legend>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="ubicacionManzanero"><label class="form-check-label" for="ubicacionManzanero">Manzanero</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="ubicacionMedianero"><label class="form-check-label" for="ubicacionMedianero">Medianero</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="ubicacionCabecero"><label class="form-check-label" for="ubicacionCabecero">Cabecero</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="ubicacionCallejonLateral"><label class="form-check-label" for="ubicacionCallejonLateral">En callejón lateral</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="ubicacionEsquinero"><label class="form-check-label" for="ubicacionEsquinero">Esquinero</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="ubicacionCallejonFondo"><label class="form-check-label" for="ubicacionCallejonFondo">En callejón al fondo</label></div>
+                  <div class="form-check"><input class="form-check-input" type="checkbox" id="ubicacionDosFrentes"><label class="form-check-label" for="ubicacionDosFrentes">Medianero con dos frentes</label></div>
+                </fieldset>
+              </div>
+            </div>
+
+            <div class="row g-4 mt-1">
+              <div class="col-md-6 col-lg-3">
+                <fieldset class="checkbox-group">
+                  <legend>30. Hidrología</legend>
+                  <div class="form-check"><input class="form-check-input" type="radio" name="hidrologia" id="hidrologiaExcelente"><label class="form-check-label" for="hidrologiaExcelente">Excelente</label></div>
+                  <div class="form-check"><input class="form-check-input" type="radio" name="hidrologia" id="hidrologiaMuyBueno"><label class="form-check-label" for="hidrologiaMuyBueno">Muy bueno</label></div>
+                  <div class="form-check"><input class="form-check-input" type="radio" name="hidrologia" id="hidrologiaBueno"><label class="form-check-label" for="hidrologiaBueno">Bueno</label></div>
+                  <div class="form-check"><input class="form-check-input" type="radio" name="hidrologia" id="hidrologiaRegular"><label class="form-check-label" for="hidrologiaRegular">Regular</label></div>
+                  <div class="form-check"><input class="form-check-input" type="radio" name="hidrologia" id="hidrologiaMalo"><label class="form-check-label" for="hidrologiaMalo">Malo</label></div>
+                </fieldset>
+              </div>
+              <div class="col-md-6 col-lg-3">
+                <fieldset class="checkbox-group">
+                  <legend>31. Uso del suelo</legend>
+                  <div class="form-check"><input class="form-check-input" type="radio" name="usoSuelo" id="usoExcelente"><label class="form-check-label" for="usoExcelente">Excelente</label></div>
+                  <div class="form-check"><input class="form-check-input" type="radio" name="usoSuelo" id="usoMuyBueno"><label class="form-check-label" for="usoMuyBueno">Muy bueno</label></div>
+                  <div class="form-check"><input class="form-check-input" type="radio" name="usoSuelo" id="usoBueno"><label class="form-check-label" for="usoBueno">Bueno</label></div>
+                  <div class="form-check"><input class="form-check-input" type="radio" name="usoSuelo" id="usoRegular"><label class="form-check-label" for="usoRegular">Regular</label></div>
+                  <div class="form-check"><input class="form-check-input" type="radio" name="usoSuelo" id="usoMalo"><label class="form-check-label" for="usoMalo">Malo</label></div>
+                </fieldset>
+              </div>
+              <div class="col-lg-6">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="valorUnitario" class="form-label">32. Valor unitario del terreno (₡ / m²)</label>
+                    <input id="valorUnitario" type="number" class="form-control">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="valorHectarea" class="form-label">Valor unitario del terreno (₡ / hectárea)</label>
+                    <input id="valorHectarea" type="number" class="form-control">
+                  </div>
+                  <div class="col-12">
+                    <label for="valorTotalTerreno" class="form-label">33. Valor total del terreno (casilla 22 x casilla 32)</label>
+                    <input id="valorTotalTerreno" type="number" class="form-control">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card shadow-sm border-0">
+          <div class="card-body">
+            <h2 class="h5 mb-3"><span class="badge text-bg-primary me-2">Cuadro III</span>Descripción de construcciones, instalaciones y obras complementarias</h2>
+            <div class="row g-3">
+              <div class="col-md-4">
+                <label for="usoConstruccion" class="form-label">34. Uso</label>
+                <input id="usoConstruccion" type="text" class="form-control">
+              </div>
+              <div class="col-md-2">
+                <label for="edadConstruccion" class="form-label">35. Edad</label>
+                <input id="edadConstruccion" type="number" class="form-control">
+              </div>
+              <div class="col-md-3">
+                <label for="estadoConstruccion" class="form-label">36. Estado</label>
+                <input id="estadoConstruccion" type="text" class="form-control">
+              </div>
+              <div class="col-md-3">
+                <label for="pisosConstruccion" class="form-label">37. N° pisos</label>
+                <input id="pisosConstruccion" type="number" class="form-control">
+              </div>
+              <div class="col-md-3">
+                <label for="numeroAposentos" class="form-label">38. Número de aposentos</label>
+                <input id="numeroAposentos" type="number" class="form-control">
+              </div>
+              <div class="col-md-3">
+                <label for="areaConstruida" class="form-label">39. Área construida</label>
+                <input id="areaConstruida" type="number" class="form-control">
+              </div>
+              <div class="col-md-3">
+                <label for="valorMetroConstruido" class="form-label">40. Valor por m²</label>
+                <input id="valorMetroConstruido" type="number" class="form-control">
+              </div>
+              <div class="col-md-3">
+                <label for="valorConstruccion" class="form-label">41. Valor de construcción</label>
+                <input id="valorConstruccion" type="number" class="form-control">
+              </div>
+              <div class="col-12">
+                <label for="valorTotalConstrucciones" class="form-label">42. Valor total de las construcciones (llevar a casilla 50)</label>
+                <input id="valorTotalConstrucciones" type="number" class="form-control">
+              </div>
+              <div class="col-12">
+                <label for="zonaHomogenea" class="form-label">43. Descripción de zona homogénea</label>
+                <textarea id="zonaHomogenea" rows="2" class="form-control"></textarea>
+              </div>
+            </div>
+
+            <div class="row g-3 mt-1">
+              <div class="col-md-2">
+                <label for="paredesExternas" class="form-label">44. Paredes externas</label>
+                <input id="paredesExternas" type="text" class="form-control">
+              </div>
+              <div class="col-md-2">
+                <label for="paredesInternas" class="form-label">Paredes internas</label>
+                <input id="paredesInternas" type="text" class="form-control">
+              </div>
+              <div class="col-md-2">
+                <label for="cubierta" class="form-label">45. Cubierta</label>
+                <input id="cubierta" type="text" class="form-control">
+              </div>
+              <div class="col-md-2">
+                <label for="cielos" class="form-label">46. Cielos</label>
+                <input id="cielos" type="text" class="form-control">
+              </div>
+              <div class="col-md-2">
+                <label for="pisos" class="form-label">47. Pisos</label>
+                <input id="pisos" type="text" class="form-control">
+              </div>
+              <div class="col-md-2">
+                <label for="banos" class="form-label">48. Baños</label>
+                <input id="banos" type="text" class="form-control">
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card shadow-sm border-0">
+          <div class="card-body">
+            <h2 class="h5 mb-3"><span class="badge text-bg-primary me-2">Cuadro IV</span>Determinación del valor</h2>
+            <div class="row g-3">
+              <div class="col-md-4">
+                <label for="casilla49" class="form-label">49. Valor total del terreno (de casilla 33)</label>
+                <div class="input-group">
+                  <span class="input-group-text">₡</span>
+                  <input id="casilla49" type="number" class="form-control">
+                </div>
+              </div>
+              <div class="col-md-4">
+                <label for="casilla50" class="form-label">50. Valor total de la construcción</label>
+                <div class="input-group">
+                  <span class="input-group-text">₡</span>
+                  <input id="casilla50" type="number" class="form-control">
+                </div>
+              </div>
+              <div class="col-md-4">
+                <label for="casilla51" class="form-label">51. Valor total del terreno y construcción</label>
+                <div class="input-group">
+                  <span class="input-group-text">₡</span>
+                  <input id="casilla51" type="number" class="form-control">
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card shadow-sm border-0">
+          <div class="card-body">
+            <h2 class="h5 mb-3">Declaración y firma</h2>
+            <div class="row g-3 align-items-end">
+              <div class="col-lg-6">
+                <p class="mb-2">Declaro que toda la presente información es cierta, correcta y verdadera.</p>
+                <label for="firmaPropietario" class="form-label">Firma del propietario</label>
+                <input id="firmaPropietario" type="text" class="form-control">
+              </div>
+              <div class="col-sm-6 col-lg-3">
+                <label for="asistenciaFuncionario" class="form-label">Asistencia del funcionario municipal</label>
+                <select id="asistenciaFuncionario" class="form-select">
+                  <option selected disabled>Seleccione</option>
+                  <option value="si">Sí</option>
+                  <option value="no">No</option>
+                </select>
+              </div>
+              <div class="col-sm-6 col-lg-3">
+                <label for="fechaDeclaracion" class="form-label">Fecha</label>
+                <input id="fechaDeclaracion" type="date" class="form-control">
+              </div>
+              <div class="col-12">
+                <p class="small text-secondary mb-0">Este formulario debe ser enviado al correo electrónico <strong>bsandi@desamparados.go.cr</strong>. Consultas al teléfono <strong>2217-3551</strong>.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="d-flex flex-wrap gap-2 justify-content-end">
+          <button type="reset" class="btn btn-outline-secondary">Limpiar</button>
+          <button type="submit" class="btn btn-primary">Guardar declaración</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
